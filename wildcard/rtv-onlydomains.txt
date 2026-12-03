@@ -334,7 +334,7 @@ s113.ontvtime.ru
 cdn.mnogotv.com
 
 # tvtema.org
-#tvtema.org
+tvtema.org
 api.dommir.top
 flussonic.mkpnet.ru
 fs.uplink.kz
