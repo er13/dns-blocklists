@@ -346,15 +346,19 @@ tvcdn01.oktv.kz
 
 # smotret.tv
 smotret.tv
+# telek-tv.top is a clone of smotret.tv
 iam-profi.ru
 2kita.com
 #tv.2kita.com
 cdn.wfc.tv
 proofix.ru
 #v4.proofix.ru
-tsv.md
+awmcdn.link
+#r2.awmcdn.link
+server1.musical.uz
 streaming.thestream.cyou
-#wz-kt.ktk.kz
+tsv.md
+wz-kt.ktk.kz
 
 # SPB TV
 spbtv.online
