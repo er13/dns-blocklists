@@ -148,6 +148,7 @@ chetv.ru
 # ТВ Центр aka ТВЦ
 tvc.ru
 tvci.ru
+tvc-hls.cdnvideo.ru
 
 # 360°
 360.ru
