@@ -355,7 +355,9 @@ proofix.ru
 #v4.proofix.ru
 awmcdn.link
 #r2.awmcdn.link
+server.musical.uz
 server1.musical.uz
+server2.musical.uz
 streaming.thestream.cyou
 tsv.md
 wz-kt.ktk.kz
